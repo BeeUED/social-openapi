@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "social-openapi",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "social-openapi-db",
+			"database_id": "5c2ff85c-2550-4bbd-a1bf-81616c617d3a"
+		}
+	]
+}
